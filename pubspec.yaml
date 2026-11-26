@@ -1,0 +1,59 @@
+name: merkalocal
+description: "MerkaLocal: productos, negocios y emergencias de tu municipio."
+# Evita publicar el paquete por accidente en pub.dev.
+publish_to: 'none'
+
+# versión visible (1.1.0) + número de compilación (1) para Android
+version: 1.1.0+2
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- Base de datos ---
+  sqflite: ^2.4.1            # SQLite: tablas, consultas con parámetros, INSERT/DELETE
+  path: ^1.9.0               # arma rutas de archivos (businesshop2.db, fotos)
+  path_provider: ^2.1.5      # carpeta privada de la app para guardar las fotos
+
+  # --- Sensores ---
+  geolocator: ^14.0.0        # GPS: permiso de ubicación y municipio más cercano
+  image_picker: ^1.1.2       # cámara y galería para la foto del producto
+  sensors_plus: ">=6.1.0 <8.0.0"  # acelerómetro: sacudir el celular -> 911
+
+  # --- Multimedia y servicios ---
+  audioplayers: ^6.1.0       # reproduce el sonido de alerta (assets/audio)
+  url_launcher: ^6.3.1       # abre el marcador del teléfono (tel:)
+
+  # --- Seguridad ---
+  flutter_secure_storage: ">=9.2.4 <12.0.0"  # token de sesión cifrado (Android Keystore)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  # Incluye la fuente de íconos de Material (Icons.home, Icons.search, ...)
+  uses-material-design: true
+
+  assets:
+    # Licencia de la fuente Poppins (SIL Open Font License), se muestra en la app.
+    - assets/fonts/OFL.txt
+    # Recursos multimedia: imagen del logotipo y sonido de alerta.
+    - assets/images/
+    - assets/audio/
+
+  # Guía de estilo · 03 Tipografía: PoppinsLocal con pesos 400, 600 y 700.
+  # Va incluida en la app, así funciona sin internet.
+  fonts:
+    - family: PoppinsLocal
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
