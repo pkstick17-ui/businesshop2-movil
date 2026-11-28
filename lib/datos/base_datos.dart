@@ -8,12 +8,12 @@ import '../modelos/negocio.dart';
 import '../modelos/producto.dart';
 import 'semillas.dart';
 
-/// Crea y abre la base de datos SQLite local de BusineSSHOP2 (paquete sqflite).
+/// Crea y abre la base de datos SQLite local de BusinessSHOP (paquete sqflite).
 ///
 /// El archivo vive dentro del almacenamiento privado de la app
 /// (/data/data/<paquete>/databases/), al que otras apps no tienen acceso.
 class BaseDatos {
-  static const String nombreArchivo = 'businesshop2.db';
+  static const String nombreArchivo = 'businesshop.db';
 
   /// Si cambia el esquema, se sube la versión y se agrega la migración en
   /// [_actualizar].

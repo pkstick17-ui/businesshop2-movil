@@ -1,12 +1,12 @@
-// Pruebas básicas de MerkaLocal.
-// Si tu proyecto no se llama "merkalocal", cambia "package:merkalocal/..."
+// Pruebas básicas de BusinessSHOP.
+// Si tu proyecto no se llama "businesshop", cambia "package:businesshop/..."
 // por el nombre de tu proyecto (el que aparece en "name:" de pubspec.yaml).
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:merkalocal/datos/repositorio.dart';
-import 'package:merkalocal/estado/app_estado.dart';
-import 'package:merkalocal/main.dart';
+import 'package:businesshop/datos/repositorio.dart';
+import 'package:businesshop/estado/app_estado.dart';
+import 'package:businesshop/main.dart';
 
 void main() {
   // En las pruebas no hay SQLite: se usan los datos iniciales en memoria.

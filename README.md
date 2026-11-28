@@ -1,4 +1,4 @@
-# MerkaLocal — proyecto Flutter para Android
+# BusinessSHOP — proyecto Flutter para Android
 
 Proyecto completo (igual al que crea `flutter create`), listo para abrir en
 **Android Studio** y correr en tu **celular Android** o en el emulador.
@@ -22,7 +22,7 @@ El script prepara el proyecto con tu Flutter (`flutter create .` solo agrega
 lo que falte, no borra nada; luego `flutter pub get`) y abre Android Studio.
 
 **Opción manual:** en Android Studio → *File → Open* → elige la carpeta
-`merkalocal` (la que tiene `pubspec.yaml`). Si sale el aviso
+del proyecto (la que tiene `pubspec.yaml`). Si sale el aviso
 *"Pub get has not been run"*, da clic en **Get dependencies**.
 
 > La primera vez que corras la app, Gradle descarga cosas (≈ 5–10 min con
@@ -78,11 +78,11 @@ Gradle 8.14 · Android Gradle Plugin 8.11.1 · Kotlin 2.2.20 · minSdk 24
 ## Estructura
 
 ```
-merkalocal/
+businesshop/
 ├── abrir_en_android_studio.bat / .sh   abre el proyecto en Android Studio
 ├── pubspec.yaml                         nombre, versión, dependencias, assets y fuente Poppins
 ├── assets/fonts/                        Poppins 400 / 600 / 700 + licencia OFL
-├── assets/images/logo_merkalocal.png    logotipo (pantalla "¿Dónde estás?")
+├── assets/images/logo_businesshop.png   logotipo (pantalla "¿Dónde estás?")
 ├── assets/audio/alerta.wav              sonido de alerta (sacudir en Emergencias)
 ├── android/                             proyecto Android (permisos y seguridad en AndroidManifest.xml)
 ├── test/widget_test.dart                pruebas (flutter test)
@@ -120,9 +120,9 @@ merkalocal/
 | White | `#FFFFFF` | Tarjetas, barra superior e inferior, campos de búsqueda |
 | Border | `#E1E8F2` | Bordes, divisores, estado "Cerrado" |
 
-Excepciones (comentadas en el código): el logotipo **MerkaLocal** y el ícono de
-la app conservan su verde y naranja (la *regla de origen* dice que los colores
-de logos no son parte de la paleta), la "G" de Google conserva su azul, y la
+El logotipo **BusinessSHOP** usa los colores de la guía: "Business" en Navy y
+"SHOP" en Blue; el ícono de la app es un carrito blanco sobre Blue.
+Excepciones (comentadas en el código): la "G" de Google conserva su azul, y la
 tarjeta **911**, los mensajes de error y el botón "Eliminar" usan rojo porque la
 guía no tiene color de alerta.
 
@@ -133,7 +133,7 @@ pesos 400, 600 y 700.
 | Nivel | Tamaño · peso | Dónde se usa en la app |
 |---|---|---|
 | H1 | 48 · 700 | Definido; en celular no cabe, se reserva para tablet/web |
-| H2 | 30 · 700 | Título principal: "¿Dónde estás?", "Bienvenido a MerkaLocal", nombre en el detalle |
+| H2 | 30 · 700 | Título principal: "¿Dónde estás?", "Bienvenido a BusinessSHOP", nombre en el detalle |
 | H3 | 21 · 700 | Barra superior, tarjetas de negocio/producto, mensajes vacíos, 911 |
 | Cuerpo | 16–17 · 400 | Descripciones, campos de texto, opciones del menú |
 | Meta | 12–13 · 600 | Encabezados de sección, categorías, horarios, notas de ayuda |

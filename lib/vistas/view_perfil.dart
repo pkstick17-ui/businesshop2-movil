@@ -115,7 +115,7 @@ class ViewPerfil extends StatelessWidget {
             const Padding(
               padding: EdgeInsets.symmetric(vertical: 20),
               child: Text(
-                'MerkaLocal v1.1.0',
+                'BusinessSHOP v1.1.0',
                 textAlign: TextAlign.center,
                 style: AppTexto.meta,
               ),
@@ -274,14 +274,14 @@ class ViewPerfil extends StatelessWidget {
         children: [
           const AvatarEmoji(emoji: '👋', tamano: 84, circular: true),
           const SizedBox(height: 20),
-          // H2 en Navy; el nombre conserva los colores del logotipo.
+          // H2 en Navy; el nombre lleva los colores del logotipo (Navy + Blue).
           const Text.rich(
             TextSpan(
               style: AppTexto.h2,
               children: [
                 TextSpan(text: 'Bienvenido a '),
-                TextSpan(text: 'Merka', style: TextStyle(color: AppColores.logoMerka)),
-                TextSpan(text: 'Local', style: TextStyle(color: AppColores.logoLocal)),
+                TextSpan(text: 'Business'),
+                TextSpan(text: 'SHOP', style: TextStyle(color: AppColores.blue)),
               ],
             ),
             textAlign: TextAlign.center,

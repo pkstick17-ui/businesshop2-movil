@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # ============================================================
-#  Abre el proyecto MerkaLocal en Android Studio (Linux / macOS).
+#  Abre el proyecto BusinessSHOP en Android Studio (Linux / macOS).
 #  Uso:  ./abrir_en_android_studio.sh
 # ============================================================
 cd "$(dirname "$0")" || exit 1
 
 if command -v flutter >/dev/null 2>&1; then
   echo "Preparando el proyecto con Flutter..."
-  flutter create --platforms=android --project-name merkalocal --org com.example .
+  flutter create --platforms=android --project-name businesshop --org com.example .
   flutter pub get
 else
   echo "[Aviso] No encontré el comando 'flutter' en el PATH."

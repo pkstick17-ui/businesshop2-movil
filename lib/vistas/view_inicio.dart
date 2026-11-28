@@ -11,7 +11,7 @@ import 'widgets/avatar_emoji.dart';
 import 'widgets/encabezado_seccion.dart';
 import 'widgets/estado_vacio.dart';
 import 'widgets/item_negocio.dart';
-import 'widgets/logo_merkalocal.dart';
+import 'widgets/logo_businesshop.dart';
 
 /// Pestaña Inicio.
 /// Sin municipio -> muestra "¿Dónde estás?".
@@ -42,7 +42,7 @@ class ViewInicio extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: const LogoMerkaLocal(tamano: 22),
+        title: const LogoBusinessShop(tamano: 22),
         actions: [
           Center(child: _BotonMunicipio(municipio: municipio)),
           const SizedBox(width: 12),

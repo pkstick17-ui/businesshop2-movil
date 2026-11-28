@@ -18,7 +18,7 @@
          allowBackup / dataExtractionRules: los datos no salen del celular.
          usesCleartextTraffic="false": se prohíbe cualquier conexión HTTP sin cifrar. -->
     <application
-        android:label="MerkaLocal"
+        android:label="BusinessSHOP"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher"
         android:allowBackup="false"

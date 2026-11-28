@@ -6,7 +6,7 @@ import '../servicios/ubicacion.dart';
 import '../tema/colores.dart';
 import '../tema/tipografia.dart';
 import 'widgets/boton_principal.dart';
-import 'widgets/logo_merkalocal.dart';
+import 'widgets/logo_businesshop.dart';
 
 /// "¿Dónde estás?" — pantalla para elegir el municipio.
 ///
@@ -113,16 +113,16 @@ class _ViewSeleccionarMunicipioState extends State<ViewSeleccionarMunicipio> {
           Center(
             child: ClipOval(
               child: Image.asset(
-                'assets/images/logo_merkalocal.png',
+                'assets/images/logo_businesshop.png',
                 width: 72,
                 height: 72,
                 fit: BoxFit.cover,
-                semanticLabel: 'Logotipo de MerkaLocal',
+                semanticLabel: 'Logotipo de BusinessSHOP',
               ),
             ),
           ),
           const SizedBox(height: 6),
-          const Center(child: LogoMerkaLocal(tamano: 22)),
+          const Center(child: LogoBusinessShop(tamano: 22)),
           const SizedBox(height: 16),
           // H2: título principal de la pantalla
           const Text('¿Dónde estás?', textAlign: TextAlign.center, style: AppTexto.h2),

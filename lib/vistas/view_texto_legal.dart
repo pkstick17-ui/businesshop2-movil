@@ -51,7 +51,7 @@ class ViewTextoLegal extends StatelessWidget {
             Text(s.texto, style: AppTexto.cuerpo),
             const SizedBox(height: 20),
           ],
-          const Text('MerkaLocal v1.1.0', style: AppTexto.meta),
+          const Text('BusinessSHOP v1.1.0', style: AppTexto.meta),
         ],
       ),
     );
@@ -60,8 +60,8 @@ class ViewTextoLegal extends StatelessWidget {
 
 const List<SeccionLegal> _terminos = [
   SeccionLegal(
-    '1. ¿Qué es MerkaLocal?',
-    'MerkaLocal es una aplicación para encontrar productos, negocios y números '
+    '1. ¿Qué es BusinessSHOP?',
+    'BusinessSHOP es una aplicación para encontrar productos, negocios y números '
         'de emergencia de tu municipio.',
   ),
   SeccionLegal(
@@ -72,7 +72,7 @@ const List<SeccionLegal> _terminos = [
   SeccionLegal(
     '3. Publicaciones',
     'Cada vendedor es responsable de la información, precios y disponibilidad '
-        'de lo que publica. MerkaLocal no vende directamente ningún producto.',
+        'de lo que publica. BusinessSHOP no vende directamente ningún producto.',
   ),
   SeccionLegal(
     '4. Contenido no permitido',

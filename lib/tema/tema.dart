@@ -6,7 +6,7 @@ import 'tipografia.dart';
 
 /// Tema general de la app, armado con la guía de estilo:
 /// paleta azul (colores.dart) y tipografía Poppins (tipografia.dart).
-ThemeData temaMerkaLocal() {
+ThemeData temaBusinessShop() {
   return ThemeData(
     useMaterial3: true,
     fontFamily: AppTexto.familia,

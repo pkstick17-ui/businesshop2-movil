@@ -28,7 +28,7 @@ void mostrarHojaPublicar(
               const AvatarEmoji(emoji: '🛍️', tamano: 76, circular: true),
               const SizedBox(height: 16),
               const Text(
-                'Vende en MerkaLocal',
+                'Vende en BusinessSHOP',
                 textAlign: TextAlign.center,
                 style: AppTexto.h3,
               ),

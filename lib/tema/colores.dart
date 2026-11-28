@@ -40,11 +40,6 @@ class AppColores {
   // Fuera de la paleta de interfaz
   // ---------------------------------------------------------------------------
 
-  /// Colores del logotipo "MerkaLocal". Por la regla de origen, los colores
-  /// de logos no forman parte de la paleta y se conservan.
-  static const Color logoMerka = Color(0xFF16A34A);
-  static const Color logoLocal = Color(0xFFF97316);
-
   /// Solo para la tarjeta de emergencias 911: la guía no define un color
   /// de alerta y aquí el rojo comunica peligro.
   static const Color alerta = Color(0xFFDC2626);

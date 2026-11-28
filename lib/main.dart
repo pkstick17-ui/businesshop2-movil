@@ -43,9 +43,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'MerkaLocal',
+      title: 'BusinessSHOP',
       debugShowCheckedModeBanner: false,
-      theme: temaMerkaLocal(),
+      theme: temaBusinessShop(),
       home: const ViewPrincipal(),
     );
   }

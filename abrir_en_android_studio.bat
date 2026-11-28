@@ -1,6 +1,6 @@
 @echo off
 rem ============================================================
-rem  Abre el proyecto MerkaLocal en Android Studio (Windows).
+rem  Abre el proyecto BusinessSHOP en Android Studio (Windows).
 rem  Doble clic a este archivo.
 rem ============================================================
 cd /d "%~dp0"
@@ -8,7 +8,7 @@ cd /d "%~dp0"
 where flutter >nul 2>nul
 if errorlevel 1 goto sinflutter
 echo Preparando el proyecto con Flutter...
-call flutter create --platforms=android --project-name merkalocal --org com.example .
+call flutter create --platforms=android --project-name businesshop --org com.example .
 call flutter pub get
 goto buscarstudio
 
